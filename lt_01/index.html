@@ -1,0 +1,556 @@
+<!doctype html>
+<html lang="ru">
+<head> 
+<meta charset="utf-8" /> 
+<meta name="viewport" content="width=device-width, initial-scale=1" /> 
+<title>LASERTEAM — Промышленные станки лазерной резки</title> 
+<meta name="description" content="Производство 3- и 6-метровых лазерных станков для резки металла. Киев, Украина." /> 
+
+<!-- SEO -->
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://laserteam.ua/">
+<meta property="og:title" content="LASERTEAM — Промышленные станки лазерной резки">
+<meta property="og:description" content="Производство 3- и 6-метровых лазерных станков для резки металла">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "LASERTEAM",
+      "url": "https://laserteam.ua/",
+      "telephone": "+380973913403",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ул. Олега Мудрака, 17, Институт Химии",
+        "addressLocality": "Киев",
+        "addressCountry": "UA"
+      }
+    }
+  ]
+}
+</script>
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+
+<style> 
+:root{ --bg: #f3f4f6; --card: #ffffff; --text: #111827; --muted: #4b5563; --line: #d1d5db; --graphite: #111827; --accent: #1f4b99; } 
+*{box-sizing:border-box} 
+body{ margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; color:var(--text); background:var(--bg); line-height:1.6; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; } 
+.container{max-width:1100px;margin:0 auto;padding:0 18px;} 
+a{color:inherit; text-decoration:none;} 
+header{ position:sticky;top:0;z-index:50; background:rgba(243,244,246,0.92); backdrop-filter: blur(8px); border-bottom:1px solid var(--line); } 
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;} 
+.brand{display:flex;flex-direction:column;gap:2px;min-width:160px;} 
+.brand .name{font-weight:800;letter-spacing:0.06em;font-size:18px;} 
+.brand .tag{font-size:12px;color:var(--muted);} 
+.actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:flex-end;} 
+.btn{ display:inline-flex;align-items:center;justify-content:center;gap:8px; border:1px solid var(--line); background:var(--card); color:var(--text); padding:12px 14px; border-radius:12px; font-weight:650; font-size:16px; min-height:44px; white-space:nowrap; cursor:pointer; transition:all 0.2s; } 
+.btn:hover{transform:translateY(-1px); box-shadow:0 4px 12px rgba(0,0,0,0.08);} 
+.btn.primary{background:var(--graphite);color:#fff;border-color:transparent;} 
+.btn.primary:hover{background:#000;} 
+.btn.accent{background:var(--accent);color:#fff;border-color:transparent;} 
+.btn.accent:hover{background:#153a7a;} 
+.btn.ghost{background:transparent;} 
+.btn small{font-weight:600;opacity:0.9;} 
+.hero{padding:22px 0 16px;} 
+.hero-grid{display:grid;grid-template-columns: 1.1fr 0.9fr;gap:18px;align-items:stretch;} 
+.card{ background:var(--card); border:1px solid var(--line); border-radius:18px; padding:18px; box-shadow: 0 1px 0 rgba(17,24,39,0.04); } 
+.kicker{color:var(--muted);font-size:13px;letter-spacing:0.02em;margin:0 0 10px 0;} 
+h1{margin:0;font-size:28px;line-height:1.25;letter-spacing:-0.01em;} 
+.sub{margin-top:12px;font-size:18px;color:var(--text);font-weight:650;} 
+.sub2{margin-top:8px;font-size:16px;color:var(--muted);} 
+.hero-cta{display:grid;gap:10px;margin-top:14px;} 
+.hero-cta .btn{width:100%;font-size:17px;padding:14px 16px;border-radius:14px;} 
+.note{font-size:13px;color:var(--muted);margin-top:8px;} 
+
+/* Улучшенные плейсхолдеры */
+.photo-placeholder {
+    border-radius: 18px;
+    border: 1px solid var(--line);
+    overflow: hidden;
+    position: relative;
+    min-height: 300px;
+    background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.photo-placeholder.gray {
+    background: linear-gradient(135deg, #374151 0%, #4b5563 100%);
+}
+
+.photo-placeholder.blue {
+    background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+}
+
+.photo-placeholder-content {
+    text-align: center;
+    padding: 20px;
+    color: rgba(255,255,255,0.9);
+    z-index: 2;
+}
+
+.placeholder-graphic {
+    margin: 0 auto 20px;
+    width: 120px;
+    height: 120px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.placeholder-label {
+    font-size: 18px;
+    font-weight: 650;
+    margin-bottom: 8px;
+}
+
+.placeholder-note {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+/* Графика для плейсхолдеров */
+.laser-machine {
+    position: relative;
+    width: 80px;
+    height: 40px;
+    background: linear-gradient(90deg, #3b82f6 0%, #60a5fa 100%);
+    border-radius: 4px;
+    margin: 0 auto;
+}
+
+.laser-machine::before {
+    content: '';
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 20px;
+    height: 20px;
+    background: radial-gradient(circle, #fbbf24 0%, #f59e0b 100%);
+    border-radius: 50%;
+    box-shadow: 0 0 20px #f59e0b;
+}
+
+.laser-machine::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    right: -20px;
+    width: 30px;
+    height: 2px;
+    background: linear-gradient(90deg, #f59e0b 0%, transparent 100%);
+}
+
+.metal-sheet {
+    width: 60px;
+    height: 40px;
+    background: linear-gradient(45deg, #9ca3af 25%, #d1d5db 25%, #d1d5db 50%, #9ca3af 50%, #9ca3af 75%, #d1d5db 75%);
+    background-size: 20px 20px;
+    border-radius: 4px;
+    position: relative;
+    overflow: hidden;
+}
+
+.metal-sheet::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, transparent, rgba(59, 130, 246, 0.2), transparent);
+}
+
+.control-panel {
+    width: 70px;
+    height: 50px;
+    background: linear-gradient(135deg, #111827 0%, #374151 100%);
+    border-radius: 8px;
+    padding: 8px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px;
+}
+
+.control-button {
+    width: 12px;
+    height: 12px;
+    background: #3b82f6;
+    border-radius: 50%;
+}
+
+.control-screen {
+    grid-column: span 3;
+    height: 15px;
+    background: #10b981;
+    border-radius: 3px;
+    margin-top: 4px;
+}
+
+/* Фоновые элементы */
+.bg-grid {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px);
+    background-size: 20px 20px;
+    opacity: 0.5;
+}
+
+.bg-dots {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: radial-gradient(rgba(255,255,255,0.1) 1px, transparent 1px);
+    background-size: 20px 20px;
+    opacity: 0.3;
+}
+
+/* Остальные стили */
+section{padding:14px 0;} 
+.section-title{margin:0 0 10px 0;font-size:20px;line-height:1.25;letter-spacing:-0.01em;} 
+.split{display:grid;grid-template-columns: 1fr 1fr;gap:12px;} 
+.pill{ display:inline-flex;align-items:center;gap:8px; padding:8px 12px;border-radius:999px; background:#f9fafb;border:1px solid var(--line); font-size:13px;font-weight:650;width:fit-content; } 
+.muted{color:var(--muted);font-size:16px;} 
+ul.clean{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:8px;font-size:16px;} 
+ul.clean li{padding-left:14px;position:relative;} 
+ul.clean li:before{ content:"";position:absolute;left:0;top:0.7em; width:6px;height:6px;border-radius:999px; background: var(--graphite);opacity:0.85;transform: translateY(-50%); } 
+.inline-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;} 
+.inline-cta .btn{font-size:15px;padding:10px 12px;border-radius:12px;} 
+.sticky-bottom{ position:fixed;left:0;right:0;bottom:0;z-index:60; padding:10px 14px; background:rgba(243,244,246,0.92); backdrop-filter: blur(8px); border-top:1px solid var(--line); display:none; } 
+.sticky-bottom .row{display:grid;grid-template-columns: 1fr 1fr;gap:10px;} 
+footer{padding:22px 0 90px;color:var(--muted);font-size:14px;} 
+.footer-card{background:transparent;border-top:1px solid var(--line);padding-top:16px;} 
+
+/* Галерея плейсхолдеров */
+.placeholder-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.placeholder-item {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+}
+
+.placeholder-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 15px;
+    background: var(--accent);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 24px;
+}
+
+@media (max-width: 900px){ 
+    .hero-grid{ grid-template-columns: 1fr; } 
+    .photo-placeholder{ min-height: 260px; } 
+} 
+
+@media (max-width: 640px){ 
+    .brand .tag{ display:none; } 
+    .actions .btn:not(.primary){ display:none; } 
+    h1{ font-size:26px; } 
+    .split{ grid-template-columns: 1fr; } 
+    .sticky-bottom{ display:block; } 
+    footer{ padding-bottom:110px; } 
+    .placeholder-gallery { grid-template-columns: 1fr; }
+} 
+</style> 
+
+</head> 
+
+<body> 
+<header> 
+<div class="container"> 
+<div class="topbar"> 
+<div class="brand"> 
+<div class="name">LASERTEAM</div> 
+<div class="tag">Киев · промышленное оборудование</div> 
+</div> 
+<div class="actions"> 
+<a class="btn primary" href="tel:+380973913403">☎ +38 (097) 391-34-03</a> 
+<a class="btn ghost" href="https://t.me/+380973913403" target="_blank">💬 Telegram</a> 
+<a class="btn ghost" href="pdf/laserkp-general.pdf" download>📄 Скачать КП</a> 
+</div> 
+</div> 
+</div> 
+</header> 
+
+<main class="hero"> 
+<div class="container"> 
+<div class="hero-grid"> 
+<div class="card"> 
+<p class="kicker">Производство в Киеве с 2018 года</p> 
+<h1>Станки лазерной резки для промышленного производства</h1> 
+<div class="sub">3- и 6-метровые лазерные станки для листового металла</div> 
+<div class="sub2">Производим и сопровождаем станки на протяжении всего срока службы</div> 
+<div class="hero-cta"> 
+<a class="btn primary" href="tel:+380973913403">☎ Позвонить для консультации</a> 
+<a class="btn" href="https://t.me/+380973913403" target="_blank">💬 Telegram <small>— ответим в течение 15 минут</small></a> 
+<a class="btn" href="pdf/laserkp-general.pdf" download>📄 Скачать общее КП (PDF)</a> 
+</div> 
+<div class="note">Фото реальных станков будут здесь после загрузки</div> 
+</div> 
+
+<!-- ГЛАВНЫЙ ПЛЕЙСХОЛДЕР -->
+<div class="photo-placeholder blue">
+    <div class="bg-grid"></div>
+    <div class="bg-dots"></div>
+    <div class="photo-placeholder-content">
+        <div class="placeholder-graphic">
+            <div class="laser-machine"></div>
+        </div>
+        <div class="placeholder-label">Главное фото станка в работе</div>
+        <div class="placeholder-note">Рекомендуемый размер: 1200×800px, JPG</div>
+    </div>
+</div>
+
+</div> 
+</div> 
+</main> 
+
+<section> 
+<div class="container"> 
+<h2 class="section-title">Лазерные станки под разные производственные задачи</h2> 
+<div class="split"> 
+<div class="card"> 
+<div class="pill">3-метровые станки</div> 
+<p class="muted" style="margin:10px 0 0;">Рабочая зона 1500×3000. Компактный формат для большинства задач по листу.</p> 
+<ul class="clean"> 
+<li>Типовые мощности — до ~3 кВт</li> 
+<li>Тонкий и средний металл</li> 
+<li>Удобно для цехов, где важна компактность</li> 
+</ul> 
+
+<!-- Плейсхолдер для 3м станка -->
+<div class="photo-placeholder gray" style="min-height: 180px; margin: 15px 0;">
+    <div class="bg-grid"></div>
+    <div class="photo-placeholder-content">
+        <div class="placeholder-graphic" style="width: 80px; height: 80px;">
+            <div class="metal-sheet"></div>
+        </div>
+        <div class="placeholder-label" style="font-size: 14px;">Фото LT-3000</div>
+    </div>
+</div>
+
+<div class="inline-cta"> 
+<a class="btn accent" href="tel:+380973913403">Обсудить 3-метровый</a> 
+<a class="btn" href="kp-3m.html" target="_blank">🔍 Подробнее</a> 
+</div> 
+</div> 
+
+<div class="card"> 
+<div class="pill">6-метровые станки</div> 
+<p class="muted" style="margin:10px 0 0;">Формат под лист 2000×6000. Для высоких нагрузок и серийного производства.</p> 
+<ul class="clean"> 
+<li>Типовые мощности — 3–12 кВт</li> 
+<li>Толстый металл и тяжёлые режимы резки</li> 
+<li>Производства, где важна стабильность и производительность</li> 
+</ul> 
+
+<!-- Плейсхолдер для 6м станка -->
+<div class="photo-placeholder gray" style="min-height: 180px; margin: 15px 0;">
+    <div class="bg-grid"></div>
+    <div class="photo-placeholder-content">
+        <div class="placeholder-graphic" style="width: 80px; height: 80px;">
+            <div class="control-panel"></div>
+        </div>
+        <div class="placeholder-label" style="font-size: 14px;">Фото LT-6000</div>
+    </div>
+</div>
+
+<div class="inline-cta"> 
+<a class="btn accent" href="tel:+380973913403">Обсудить 6-метровый</a> 
+<a class="btn" href="kp-6m.html" target="_blank">🔍 Подробнее</a> 
+</div> 
+</div> 
+</div> 
+</div> 
+</section> 
+
+<section> 
+<div class="container"> 
+<div class="card"> 
+<h2 class="section-title" style="margin-bottom:8px;">Рассчитано на рост задач</h2> 
+<p class="muted">Ресурс конструкции и узлов закладывается с учётом тяжёлых режимов работы и развития производства.</p> 
+<p class="muted">Система управления рассчитана на повседневную работу в цеху и не требует высокой квалификации оператора.</p> 
+</div> 
+</div> 
+</section> 
+
+<section class="card"> 
+<div class="container">
+<h2>Примеры выполненных работ</h2>
+<p class="muted" style="margin-bottom: 20px;">Реальные детали, изготовленные на наших станках</p>
+
+<div class="placeholder-gallery">
+    <div class="placeholder-item">
+        <div class="placeholder-icon">🔩</div>
+        <div style="font-weight: 650; margin-bottom: 8px;">Металлоконструкции</div>
+        <div class="muted" style="font-size: 14px;">Толщина: 4-12 мм</div>
+    </div>
+    <div class="placeholder-item">
+        <div class="placeholder-icon">⚙️</div>
+        <div style="font-weight: 650; margin-bottom: 8px;">Технические детали</div>
+        <div class="muted" style="font-size: 14px;">Точность: ±0.1 мм</div>
+    </div>
+    <div class="placeholder-item">
+        <div class="placeholder-icon">🏗️</div>
+        <div style="font-weight: 650; margin-bottom: 8px;">Архитектурные элементы</div>
+        <div class="muted" style="font-size: 14px;">Нержавеющая сталь</div>
+    </div>
+    <div class="placeholder-item">
+        <div class="placeholder-icon">🚜</div>
+        <div style="font-weight: 650; margin-bottom: 8px;">Запчасти для техники</div>
+        <div class="muted" style="font-size: 14px;">Сталь, алюминий</div>
+    </div>
+</div>
+
+<!-- Плейсхолдер для галереи работ -->
+<div class="photo-placeholder" style="min-height: 250px; margin-top: 20px;">
+    <div class="bg-grid"></div>
+    <div class="photo-placeholder-content">
+        <div class="placeholder-graphic">
+            <div class="metal-sheet" style="transform: rotate(15deg);"></div>
+            <div class="metal-sheet" style="position: absolute; transform: rotate(-15deg) scale(0.8); opacity: 0.7;"></div>
+        </div>
+        <div class="placeholder-label">Галерея выполненных работ</div>
+        <div class="placeholder-note">4 примера деталей после лазерной резки</div>
+    </div>
+</div>
+
+</div>
+</section>
+
+<section class="card"> 
+<h2>Общая комплектация станка</h2> 
+<div class="pill">Станина</div> 
+<p class="muted">Сварная станина с полимерной стабилизацией. Геометрия конструкции сохраняется в течение всего срока эксплуатации.</p> 
+<div class="pill">Кинематика</div> 
+<ul> 
+<li>Рельсовые направляющие HIWIN</li> 
+<li>Цифровые серводвигатели</li> 
+<li>Шлифованная косозубая рейка М2</li> 
+<li>Прецизионные планетарные редукторы</li> 
+</ul> 
+<div class="pill">Источник лазера</div> 
+<p class="muted">Волоконные источники Raycus, MAX, Photonics актуальных промышленных серий.</p> 
+<div class="pill">Управление</div> 
+<p class="muted">Промышленная система управления станком CypCut / Au3Tech — по выбору. Работа с DXF, сохранение при аварийных отключениях.</p> 
+</section> 
+
+<section class="card"> 
+<h2>Наше производство</h2>
+<p class="muted">Современный цех с контролем качества на каждом этапе</p>
+
+<!-- Плейсхолдер для фото производства -->
+<div class="photo-placeholder gray" style="min-height: 300px; margin: 20px 0;">
+    <div class="bg-grid"></div>
+    <div class="photo-placeholder-content">
+        <div class="placeholder-graphic">
+            <div class="laser-machine" style="transform: scale(1.2);"></div>
+            <div class="laser-machine" style="position: absolute; left: -30px; transform: scale(0.8); opacity: 0.6;"></div>
+            <div class="laser-machine" style="position: absolute; right: -30px; transform: scale(0.8); opacity: 0.6;"></div>
+        </div>
+        <div class="placeholder-label">Фото нашего производственного цеха</div>
+        <div class="placeholder-note">3 рабочих станка, площадь 200 м²</div>
+    </div>
+</div>
+
+<p class="muted">Каждый станок начинается с производства основных узлов — станины, портала и подбора надёжных комплектующих.</p>
+<p class="muted">Технологичность и точность обеспечены проверенными решениями: фрезеровкой базовых поверхностей, лазерной резкой и ЧПУ-гибкой.</p>
+</section> 
+
+<section class="card">
+    <div class="container">
+        <h2>Наше производство в Киеве</h2>
+        <p class="muted">Приезжайте посмотреть станки в работе и обсудить ваши задачи</p>
+        
+        <div style="margin: 20px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+            <div>
+                <div class="pill">📍 Адрес</div>
+                <p style="font-size: 18px; margin: 10px 0;">
+                    Украина, Киев<br>
+                    ул. Олега Мудрака, 17<br>
+                    Институт Химии
+                </p>
+                
+                <div class="pill">📞 Контакты</div>
+                <p style="margin: 10px 0;">
+                    <strong>Телефон:</strong><br>
+                    <a href="tel:+380973913403" style="color: var(--accent);">+38 (097) 391-34-03</a>
+                </p>
+                
+                <div class="pill">🕒 Режим работы</div>
+                <p style="margin: 10px 0;">
+                    Пн-Пт: 9:00-18:00<br>
+                    Сб: 10:00-15:00 (по записи)
+                </p>
+            </div>
+            
+            <div>
+                <div class="pill">🗺️ Карта</div>
+                <!-- Плейсхолдер для карты -->
+                <div class="photo-placeholder" style="min-height: 200px; margin-top: 10px;">
+                    <div class="bg-grid"></div>
+                    <div class="photo-placeholder-content">
+                        <div class="placeholder-label" style="font-size: 16px;">Карта проезда</div>
+                        <div class="placeholder-note">Киев, ул. Олега Мудрака, 17</div>
+                    </div>
+                </div>
+                
+                <a href="https://maps.google.com/?q=Киев,ул.ОлегаМудрака,17,ИнститутХимии" target="_blank" class="btn" style="width:100%; margin-top:10px; font-size:14px;">
+                    📍 Открыть в Google Maps
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section style="display:none">
+<h2>Семантическое ядро</h2>
+<p>лазерный станок, лазерный станок для промышленного производства, лазерный станок листовая резка, лазерная резка металла, лазерный станок 3 метра, лазерный станок 6 метров, лазерный станок 3 кВт, лазерный станок 6 кВт, лазерный станок 12 кВт, лазерный станок для толстого металла, промышленный лазерный станок купить Украина, лазерный станок с сервисом, лазерный станок с запуском</p>
+<p>лазерний верстат, лазерний верстат для промислового виробництва, лазерна різка металу, лазерний верстат листова різка, лазерний верстат 3 метри, лазерний верстат 6 метрів, лазерний верстат 3 кВт, лазерний верстат 6 кВт, лазерний верстат 12 кВт, лазерний верстат для товстого металу, промисловий лазерний верстат купити Україна, лазерний верстат з сервісом, лазерний верстат з пусконалагодженням</p>
+</section> 
+
+</main> 
+
+<footer> 
+<div class="container"> 
+LASERTEAM · Киев · ул. Олега Мудрака, 17 · +38 (097) 391-34-03
+</div>
+</footer> 
+
+<div class="sticky-bottom"> 
+<div class="row">
+<a href="tel:+380973913403" class="btn primary">☎ Позвонить</a>
+<a href="pdf/laserkp-general.pdf" download class="btn accent">📄 КП</a>
+</div>
+</div> 
+
+</body>
+</html>
